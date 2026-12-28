@@ -19,6 +19,8 @@ I’m an accounting and finance professional who enjoys finding practical ways t
 | --- | --- | --- |
 | [TradingView Chart Toolkit](https://github.com/polovinkin94-create/tradingview-chart-toolkit#readme) | Pine Script chart visuals, conventional indicators, and transparent scenario projections that work independently of the private trading system. | [Design & code](https://github.com/polovinkin94-create/tradingview-chart-toolkit/blob/main/docs/PROJECT_GUIDE.md) |
 
+**Verification:** five private GitHub Actions workflows passed, and 214 local automated tests passed across the five projects.
+
 The projects include reproducible fictional-data tests and, where applicable, scoped validation against public accounting samples, SEC filing disclosures and Federal Reserve data. The project documentation explains each source, test scope and remaining integration boundary. Financial values are kept out of the public project materials; the tools create local results for review. These are personal learning projects created with AI-assisted development, not employer systems or production integrations.
 
 ## Professional interests
